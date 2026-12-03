@@ -222,9 +222,9 @@ As you add accounts to your authenticator app, they can get disorganized. Here's
 ### In Your Authenticator App
 
 **Rename accounts to be clear:**
-- Instead of: "john@gmail.com"
+- Instead of: "name@gmail.com"
 - Use: "Work Email (Gmail)"
-- Or: "Animal Rescue - Email"
+- Or: "Our Organization - Email"
 
 **Use icons/colors if your app supports it:**
 - Red for financial accounts
@@ -239,16 +239,16 @@ Keep a simple list of which accounts have 2FA enabled:
 2FA-ENABLED ACCOUNTS
 
 Email:
-☑ john@animalrescue.org (Google)
-☑ info@animalrescue.org (Google)
+☑ name@example.org (Google)
+☑ info@example.org (Google)
 
 Financial:
-☑ Chase Business Checking
+☑ Business checking account
 ☑ PayPal
 ☑ Stripe
 
 CRM/Database:
-☑ Bloomerang
+☑ Donor CRM
 
 Social Media:
 ☑ Facebook

@@ -286,7 +286,7 @@ An Organization lets you create shared collections of passwords.
    - **A-Z:** Yes
    - **a-z:** Yes
    - **0-9:** Yes
-   - **!@#$%^&***:** Yes
+   - **Special characters (!@#$%^&*):** Yes
 4. Click "Copy Password"
 5. Paste where needed
 
