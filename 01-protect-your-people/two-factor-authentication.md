@@ -421,7 +421,7 @@ Consider these extra protections for your most important accounts:
 
 Now that you have 2FA:
 1. **[Create onboarding/offboarding checklists](./volunteer-onboarding-checklist.md)** — Make sure new volunteers set up 2FA
-2. **[Secure your email](./../02-secure-your-email/)** — Learn about phishing protection
+2. **[Secure your email](../02-secure-your-email/)** — Learn about phishing protection
 
 ---
 
