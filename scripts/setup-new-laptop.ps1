@@ -16,7 +16,6 @@
     - Sets screen lock timeout to 5 minutes
     - Requires password on wakeup
     - Enables Find My Device
-    - Removes unnecessary pre-installed software (bloatware)
     - Creates a local administrator account for IT support
     - Generates a report of actions taken
 
@@ -28,9 +27,6 @@
 
 .PARAMETER AdminUsername
     The username for the admin account (default: "ITAdmin").
-
-.PARAMETER SkipBloatwareRemoval
-    Skips the removal of pre-installed apps.
 
 .EXAMPLE
     .\Setup-New-Laptop.ps1
@@ -54,8 +50,7 @@
 [CmdletBinding()]
 param(
     [switch]$CreateAdminAccount,
-    [string]$AdminUsername = "ITAdmin",
-    [switch]$SkipBloatwareRemoval
+    [string]$AdminUsername = "ITAdmin"
 )
 
 # Start logging
