@@ -36,10 +36,12 @@
 
 ---
 
-## What's in This Section
+## In This Section
 
-1. **[Simple Backup Strategy](./simple-backup-strategy.md)** — The 3-2-1 rule explained
-2. **[Ransomware Recovery Plan](./ransomware-recovery-plan.md)** — What to do if you're hit
+- [The 3-2-1 Backup Rule](#the-3-2-1-backup-rule)
+- [What Should You Back Up?](#what-should-you-back-up)
+- [Backup Methods Compared](#backup-methods-compared)
+- [Free Tools for Backups](#free-tools-for-backups)
 
 ---
 
@@ -138,5 +140,4 @@ After implementing this section, you should be able to say:
 
 ---
 
-**[← Back to Main Menu](../README.md)**  
-**[Next: Simple Backup Strategy →](./simple-backup-strategy.md)**
+**[← Back to Main Menu](../README.md)**
