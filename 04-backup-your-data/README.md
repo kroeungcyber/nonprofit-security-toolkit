@@ -36,13 +36,6 @@
 
 ---
 
-## What's in This Section
-
-1. **[Simple Backup Strategy](./simple-backup-strategy.md)** — The 3-2-1 rule explained
-2. **[Ransomware Recovery Plan](./ransomware-recovery-plan.md)** — What to do if you're hit
-
----
-
 ## Quick Start: Minimum Viable Backup
 
 If you only have 1 hour:
@@ -139,4 +132,4 @@ After implementing this section, you should be able to say:
 ---
 
 **[← Back to Main Menu](../README.md)**  
-**[Next: Simple Backup Strategy →](./simple-backup-strategy.md)**
+**[Next: Keep Good Records →](../05-keep-good-records/)**
