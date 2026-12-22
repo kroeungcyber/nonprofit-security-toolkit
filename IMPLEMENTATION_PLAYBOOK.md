@@ -303,7 +303,7 @@ See detailed guide: [Simple Backup Strategy](./04-backup-your-data/simple-backup
 
 **Know what technology you have and who has access.**
 
-See: [Asset Tracking Template](./05-keep-good-records/asset-tracking-template.xlsx)
+See: [Asset Tracking Template](./05-keep-good-records/asset-tracking-template.md)
 
 **What to track:**
 - All computers, phones, tablets
