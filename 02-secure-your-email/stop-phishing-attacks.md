@@ -427,7 +427,7 @@ These could be:
 
 ## Next Steps
 
-- **[Email Incident Response](./email-incident-response.md)** — What to do if spoofing happens anyway
+- **Email Incident Response** *(coming soon)* — What to do if spoofing happens anyway
 - **[Volunteer Training Guide](./volunteer-training-guide.md)** — Teach your team about phishing
 
 ---
