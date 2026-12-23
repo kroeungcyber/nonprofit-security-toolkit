@@ -38,8 +38,8 @@ Your devices hold the keys to your organization:
 ## What's in This Section
 
 1. **[Windows Laptop Security](./windows-laptop-security.md)** — Harden Windows 10/11 computers
-2. **[Mac Laptop Security](./mac-laptop-security.md)** — Secure macOS devices
-3. **[Phone Security](./phone-security.md)** — Protect iPhones and Android phones
+2. **Mac Laptop Security** *(coming soon)* — Secure macOS devices
+3. **Phone Security** *(coming soon)* — Protect iPhones and Android phones
 
 ---
 
@@ -134,7 +134,7 @@ See: [Windows Laptop Security Guide](./windows-laptop-security.md)
 
 ### Mac Computers
 
-See: [Mac Laptop Security Guide](./mac-laptop-security.md)
+See: **Mac Laptop Security Guide** *(coming soon)*
 
 **Key actions:**
 - Enable Gatekeeper (blocks untrusted software)
@@ -147,7 +147,7 @@ See: [Mac Laptop Security Guide](./mac-laptop-security.md)
 
 ### Phones and Tablets
 
-See: [Phone Security Guide](./phone-security.md)
+See: **Phone Security Guide** *(coming soon)*
 
 **Key actions:**
 - Set a strong PIN/password (not just a pattern)
