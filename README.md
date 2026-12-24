@@ -32,7 +32,7 @@ Small non-profits (5-50 people) face the same cyber threats as big companies but
 
 ---
 
-## 🎯 What's Inside (8 Core Modules)
+## 🎯 What's Inside (7 Modules & Resources)
 
 ### 1. Protect Your People 👥
 - Deploy free password managers (Bitwarden)
@@ -106,7 +106,7 @@ Real-world scenarios showing before/after security improvements
 |------|------|------------------|
 | Bitwarden | **Free** | $3-5/user/month commercial password managers |
 | Google Workspace | **Free tier** | Expensive Microsoft 365 licenses |
-| Aegis/Authy | **Free** | Hardware security keys ($20-50 each) |
+| Aegis / Google Authenticator | **Free** | Hardware security keys ($20-50 each) |
 | Built-in Antivirus | **Free** | $50/year endpoint security suites |
 | rclone + cloud storage | **Free tier** | $100+/year backup services |
 | **Total Annual Cost** | **$0** | **$500-2000 commercial equivalent** |
